@@ -1,0 +1,33 @@
+{
+  "name": "claude-animated-shorts",
+  "version": "1.0.0",
+  "author": "lyncx-01",
+  "author": "lyncx-01",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "remotion preview src/index.ts",
+    "build": "remotion render src/index.ts BridgeShort out/video.mp4",
+    "still": "node templates/scripts/bridge-stills.mjs"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^8.17.10",
+    "@react-three/postprocessing": "^2.16.3",
+    "@remotion/bundler": "^4.0.260",
+    "@remotion/cli": "^4.0.260",
+    "@remotion/renderer": "^4.0.260",
+    "@remotion/three": "^4.0.260",
+    "postprocessing": "^6.36.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.260",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.1",
+    "@types/three": "^0.170.0",
+    "@types/webxr": "^0.5.24",
+    "typescript": "^5.4.5"
+  }
+}
